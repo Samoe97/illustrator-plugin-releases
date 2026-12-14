@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- signlib-rights: Artwork drawn by John S. Fuchs from the FHWA Standard Highway Signs (2024 edition, for MUTCD 2023) specifications. © John S. Fuchs. All rights reserved. Not for commercial use without a license. -->
+<!-- Redrawn by tools/redraw.py (frame from spec, Highway Gothic legend, outlines refitted) --><svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 432 1728">
+  <metadata id="signlib-rights">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+      <rdf:Description rdf:about="">
+        <dc:title>D10-3a</dc:title>
+        <dc:creator>John S. Fuchs</dc:creator>
+        <dc:rights>Artwork drawn by John S. Fuchs from the FHWA Standard Highway Signs (2024 edition, for MUTCD 2023) specifications. © John S. Fuchs. All rights reserved. Not for commercial use without a license.</dc:rights>
+        <dc:source>FHWA Standard Highway Signs (2024 edition, for MUTCD 2023)</dc:source>
+      </rdf:Description>
+    </rdf:RDF>
+  </metadata>
+  <path d="M432 1674A54 54 0 0 1 378 1728L54 1728A54 54 0 0 1 0 1674L0 54A54 54 0 0 1 54 0L378 0A54 54 0 0 1 432 54Z" fill="#ffffff" stroke="#231f20" stroke-width="1"/>
+  <path d="M405 1674C405 1688.902 392.902 1701 378 1701L54 1701C39.098 1701 27 1688.902 27 1674L27 54C27 39.098 39.098 27 54 27L378 27C392.902 27 405 39.098 405 54Z" fill="#006747"/>
+  <path d="M357.306 252L302.285 252L302.285 108L355.372 108L355.372 126.699L320.339 126.699L320.339 163.666L343.766 163.666L343.766 182.794L320.339 182.794L320.339 233.301L357.306 233.301Z" fill="#ffffff"/>
+  <path d="M177.104 252L177.104 108L195.823 108L195.823 252Z" fill="#ffffff"/>
+  <path d="M282.39 252L227.369 252L227.369 108L245.423 108L245.423 233.301L282.39 233.301Z" fill="#ffffff"/>
+  <path d="M145.694 252L127.64 252L127.64 166.675L110.446 220.621L92.607 166.675L92.607 252L74.553 252L74.553 108L90.243 108L110.446 166.675L129.789 108L145.694 108Z" fill="#ffffff"/>
+  <path d="M15.041 1296.001L420.826 1296.001L420.826 1323.001L15.041 1323.001Z" fill="#ffffff"/>
+</svg>

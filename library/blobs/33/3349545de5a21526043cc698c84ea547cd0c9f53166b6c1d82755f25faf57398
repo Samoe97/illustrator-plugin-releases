@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- signlib-rights: Artwork drawn by John S. Fuchs from the Caltrans California MUTCD specifications. © John S. Fuchs. All rights reserved. Not for commercial use without a license. --><!-- Redrawn by tools/redraw.py (frame from spec, Highway Gothic legend, outlines refitted) --><svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 864 1296" width="12in" height="18in">
+  <metadata id="signlib-rights">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+      <rdf:Description rdf:about="">
+        <dc:title>R30B(CA)</dc:title>
+        <dc:creator>John S. Fuchs</dc:creator>
+        <dc:rights>Artwork drawn by John S. Fuchs from the Caltrans California MUTCD specifications. © John S. Fuchs. All rights reserved. Not for commercial use without a license.</dc:rights>
+        <dc:source>Caltrans California MUTCD</dc:source>
+      </rdf:Description>
+    </rdf:RDF>
+  </metadata>
+  <path d="M108 0L756 0C815.647 0 864 48.353 864 108L864 1188C864 1247.647 815.647 1296 756 1296L108 1296C48.353 1296 0 1247.647 0 1188L0 108C0 48.353 48.353 0 108 0Z" fill="#ffffff" stroke="#231f20" stroke-width="1"/>
+  <path d="M108 18L756 18C805.706 18 846 58.294 846 108L846 1188C846 1237.706 805.706 1278 756 1278L108 1278C58.294 1278 18 1237.706 18 1188L18 108C18 58.294 58.294 18 108 18ZM108 36C68.235 36 36 68.235 36 108L36 1188C36 1227.765 68.235 1260 108 1260L756 1260C795.765 1260 828 1227.765 828 1188L828 108C828 68.235 795.765 36 756 36L108 36Z" fill="#a6192e" fill-rule="evenodd"/>
+  <path d="M464.46 444.776L337.27 444.776L337.27 618.999L257.777 618.999L257.777 175.161L461.81 175.161Q505.531 175.161 537.991 193.709Q606.223 233.456 606.223 310.962Q606.223 394.43 537.991 430.865Q505.531 444.776 464.46 444.776ZM526.73 310.962Q526.73 285.127 509.506 269.89Q492.283 254.654 463.135 254.654L337.27 254.654L337.27 365.283L463.135 365.283Q492.283 365.283 509.506 350.378Q526.73 335.473 526.73 310.962Z" fill="#231f20"/>
+  <path d="M757.948 397.068C757.948 577.091 612.01 723.028 431.987 723.028C251.964 723.028 106.027 577.091 106.027 397.068C106.027 217.044 251.964 71.107 431.987 71.107C612.01 71.107 757.948 217.044 757.948 397.068ZM268.446 189.619L639.436 560.609C723.322 454.347 713.514 300.512 614.235 205.858C518.528 114.61 370.975 108.68 268.446 189.619ZM224.539 233.526C140.653 339.788 150.461 493.623 249.74 588.277C345.447 679.525 493 685.455 595.529 604.516Z" fill="#a6192e" fill-rule="evenodd"/>
+</svg>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- signlib-rights: Artwork drawn by John S. Fuchs from the FHWA Standard Highway Signs (2024 edition, for MUTCD 2023) specifications. © John S. Fuchs. All rights reserved. Not for commercial use without a license. -->
+<!-- Redrawn by tools/redraw.py (frame from spec, Highway Gothic legend, outlines refitted) --><svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 864 4320">
+  <metadata id="signlib-rights">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+      <rdf:Description rdf:about="">
+        <dc:title>D10-3a</dc:title>
+        <dc:creator>John S. Fuchs</dc:creator>
+        <dc:rights>Artwork drawn by John S. Fuchs from the FHWA Standard Highway Signs (2024 edition, for MUTCD 2023) specifications. © John S. Fuchs. All rights reserved. Not for commercial use without a license.</dc:rights>
+        <dc:source>FHWA Standard Highway Signs (2024 edition, for MUTCD 2023)</dc:source>
+      </rdf:Description>
+    </rdf:RDF>
+  </metadata>
+  <path d="M864 4212A108 108 0 0 1 756 4320L108 4320A108 108 0 0 1 0 4212L0 108A108 108 0 0 1 108 0L756 0A108 108 0 0 1 864 108Z" fill="#ffffff" stroke="#231f20" stroke-width="1"/>
+  <path d="M828 108C828 68.47 795.53 36 756 36L108 36C68.47 36 36 68.47 36 108L36 3312L828 3312L828 108Z" fill="#006747"/>
+  <path d="M36 4212C36 4251.53 68.47 4284 108 4284L756 4284C795.53 4284 828 4251.53 828 4212L828 3348L36 3348L36 4212Z" fill="#006747"/>
+  <path d="M714.613 432L604.571 432L604.571 144L710.744 144L710.744 181.397L640.679 181.397L640.679 255.331L687.532 255.331L687.532 293.588L640.679 293.588L640.679 394.603L714.613 394.603Z" fill="#ffffff"/>
+  <path d="M354.207 432L354.207 144L391.646 144L391.646 432Z" fill="#ffffff"/>
+  <path d="M564.781 432L454.739 432L454.739 144L490.847 144L490.847 394.603L564.781 394.603Z" fill="#ffffff"/>
+  <path d="M291.387 432L255.28 432L255.28 261.349L220.892 369.242L185.214 261.349L185.214 432L149.107 432L149.107 144L180.486 144L220.892 261.349L259.578 144L291.387 144Z" fill="#ffffff"/>
+</svg>

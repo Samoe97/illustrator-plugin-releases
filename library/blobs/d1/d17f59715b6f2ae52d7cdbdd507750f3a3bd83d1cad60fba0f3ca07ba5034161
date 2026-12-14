@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- signlib-rights: Artwork drawn by John S. Fuchs from the Caltrans California MUTCD specifications. © John S. Fuchs. All rights reserved. Not for commercial use without a license. -->
+<!-- Redrawn by tools/redraw.py (frame from spec, Highway Gothic legend, outlines refitted) --><svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 1728 304.56" width="24in" height="4.23in">
+  <metadata id="signlib-rights">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+      <rdf:Description rdf:about="">
+        <dc:title>G12-1(CA)</dc:title>
+        <dc:creator>John S. Fuchs</dc:creator>
+        <dc:rights>Artwork drawn by John S. Fuchs from the Caltrans California MUTCD specifications. © John S. Fuchs. All rights reserved. Not for commercial use without a license.</dc:rights>
+        <dc:source>Caltrans California MUTCD</dc:source>
+      </rdf:Description>
+    </rdf:RDF>
+  </metadata>
+  <path d="M25.412 0L1702.588 0C1716.623 0 1728 11.377 1728 25.412L1728 279.148C1728 293.183 1716.623 304.56 1702.588 304.56L25.412 304.56C11.377 304.56 0 293.183 0 279.148L0 25.412C0 11.377 11.377 0 25.412 0Z" fill="#ffffff" stroke="#231f20" stroke-width="1"/>
+  <path d="M25.412 18L1702.588 18C1706.682 18 1710 21.318 1710 25.412L1710 279.148C1710 283.242 1706.682 286.56 1702.588 286.56L25.412 286.56C21.318 286.56 18 283.242 18 279.148L18 25.412C18 21.318 21.318 18 25.412 18Z" fill="#693f23"/>
+</svg>

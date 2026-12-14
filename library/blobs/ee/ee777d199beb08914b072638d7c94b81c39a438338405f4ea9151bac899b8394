@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- signlib-rights: Artwork drawn by John S. Fuchs from the Caltrans California MUTCD specifications. © John S. Fuchs. All rights reserved. Not for commercial use without a license. -->
+<!-- Redrawn by tools/redraw.py (frame from spec, Highway Gothic legend, outlines refitted) --><svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 1728 912.24" width="24in" height="12.67in">
+  <metadata id="signlib-rights">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+      <rdf:Description rdf:about="">
+        <dc:title>SG1(CA)</dc:title>
+        <dc:creator>John S. Fuchs</dc:creator>
+        <dc:rights>Artwork drawn by John S. Fuchs from the Caltrans California MUTCD specifications. © John S. Fuchs. All rights reserved. Not for commercial use without a license.</dc:rights>
+        <dc:source>Caltrans California MUTCD</dc:source>
+      </rdf:Description>
+    </rdf:RDF>
+  </metadata>
+  <path d="M68.211 0L1659.789 0C1697.461 0 1728 30.539 1728 68.211L1728 844.029C1728 881.701 1697.461 912.24 1659.789 912.24L68.211 912.24C30.539 912.24 0 881.701 0 844.029L0 68.211C0 30.539 30.539 0 68.211 0Z" fill="#ffffff" stroke="#231f20" stroke-width="1"/>
+  <path d="M68.211 0L1659.789 0C1697.461 0 1728 30.539 1728 68.211L1728 844.029C1728 881.701 1697.461 912.24 1659.789 912.24L68.211 912.24C30.539 912.24 0 881.701 0 844.029L0 68.211C0 30.539 30.539 0 68.211 0ZM68.211 5.976C33.839 5.976 5.976 33.839 5.976 68.211L5.976 844.029C5.976 878.401 33.839 906.264 68.211 906.264L1659.79 906.264C1694.161 906.264 1722.024 878.401 1722.024 844.029L1722.024 68.211C1722.024 33.839 1694.161 5.976 1659.79 5.976L68.211 5.976Z" fill="#231f20" fill-rule="evenodd"/>
+  <path d="M68.211 25.646L1659.789 25.646C1683.297 25.646 1702.354 44.703 1702.354 68.211L1702.354 844.029C1702.354 867.537 1683.297 886.594 1659.789 886.594L68.211 886.594C44.703 886.594 25.646 867.537 25.646 844.029L25.646 68.211C25.646 44.703 44.703 25.646 68.211 25.646Z" fill="#006747"/>
+</svg>

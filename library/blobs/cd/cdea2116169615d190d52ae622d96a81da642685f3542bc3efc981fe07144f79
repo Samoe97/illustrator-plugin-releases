@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- signlib-rights: Artwork drawn by John S. Fuchs from the Caltrans California MUTCD specifications. © John S. Fuchs. All rights reserved. Not for commercial use without a license. -->
+<!-- Redrawn by tools/redraw.py (frame from spec, Highway Gothic legend, outlines refitted) --><svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 1728 740.88" width="24in" height="10.29in">
+  <metadata id="signlib-rights">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+      <rdf:Description rdf:about="">
+        <dc:title>G23-6(CA)</dc:title>
+        <dc:creator>John S. Fuchs</dc:creator>
+        <dc:rights>Artwork drawn by John S. Fuchs from the Caltrans California MUTCD specifications. © John S. Fuchs. All rights reserved. Not for commercial use without a license.</dc:rights>
+        <dc:source>Caltrans California MUTCD</dc:source>
+      </rdf:Description>
+    </rdf:RDF>
+  </metadata>
+  <path d="M1641.24 0A86.76 86.76 0 0 1 1728 86.76L1728 654.12A86.76 86.76 0 0 1 1641.24 740.88L86.76 740.88A86.76 86.76 0 0 1 0 654.12L0 86.76A86.76 86.76 0 0 1 86.76 0Z" fill="#ffffff" stroke="#231f20" stroke-width="1"/>
+  <path d="M1641.24 27C1674.223 27 1701 53.777 1701 86.76L1701 654.12C1701 687.103 1674.223 713.88 1641.24 713.88L86.76 713.88C53.777 713.88 27 687.103 27 654.12L27 86.76C27 53.777 53.777 27 86.76 27Z" fill="#006747"/>
+  <path d="M22.502 276.729L1710.028 276.729L1710.028 287.399L22.502 287.399Z" fill="#ffffff"/>
+</svg>

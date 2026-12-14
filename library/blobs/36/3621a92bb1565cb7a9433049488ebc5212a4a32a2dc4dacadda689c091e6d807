@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- signlib-rights: Artwork drawn by John S. Fuchs from the Caltrans California MUTCD specifications. © John S. Fuchs. All rights reserved. Not for commercial use without a license. -->
+<!-- Redrawn by tools/redraw.py (frame from spec, Highway Gothic legend, outlines refitted) --><svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 1728 1152" width="24in" height="16in">
+  <metadata id="signlib-rights">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+      <rdf:Description rdf:about="">
+        <dc:title>G66-21AP(CA)</dc:title>
+        <dc:creator>John S. Fuchs</dc:creator>
+        <dc:rights>Artwork drawn by John S. Fuchs from the Caltrans California MUTCD specifications. © John S. Fuchs. All rights reserved. Not for commercial use without a license.</dc:rights>
+        <dc:source>Caltrans California MUTCD</dc:source>
+      </rdf:Description>
+    </rdf:RDF>
+  </metadata>
+  <path d="M1647 0A81 81 0 0 1 1728 81L1728 1071A81 81 0 0 1 1647 1152L81 1152A81 81 0 0 1 0 1071L0 81A81 81 0 0 1 81 0Z" fill="#ffffff" stroke="#231f20" stroke-width="1"/>
+  <path d="M1647 45C1666.869 45 1683 61.131 1683 81L1683 1071C1683 1090.869 1666.869 1107 1647 1107L81 1107C61.131 1107 45 1090.869 45 1071L45 81C45 61.131 61.131 45 81 45Z" fill="#002f6c"/>
+  <path d="M1181.584 868.6L325.8 868.6L325.8 764.743L1180.54 764.743L1161.392 703.799C1159.161 694.676 1162.923 684.317 1171.196 679.541C1178.441 675.358 1188.307 676.048 1194.798 681.372L1407.578 817.703L1408.696 817.703L1408.137 818.061L1408.696 818.419L1407.576 818.419L1194.731 954.483C1178.289 966.364 1157.065 951.172 1162.079 931.692L1161.928 931.587Z" fill="#ffffff"/>
+</svg>

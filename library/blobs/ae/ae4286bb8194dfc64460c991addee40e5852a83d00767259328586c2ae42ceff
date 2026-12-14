@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- signlib-rights: Artwork drawn by John S. Fuchs from the FHWA Standard Highway Signs (2004 edition and 2012 Supplement, for MUTCD 2009) specifications. © John S. Fuchs. All rights reserved. Not for commercial use without a license. -->
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="78in" height="36in" viewBox="0 0 5616 2592">
+  <metadata id="signlib-rights">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+      <rdf:Description rdf:about="">
+        <dc:title>E2-1aP</dc:title>
+        <dc:creator>John S. Fuchs</dc:creator>
+        <dc:rights>Artwork drawn by John S. Fuchs from the FHWA Standard Highway Signs (2004 edition and 2012 Supplement, for MUTCD 2009) specifications. © John S. Fuchs. All rights reserved. Not for commercial use without a license.</dc:rights>
+        <dc:source>FHWA Standard Highway Signs (2004 edition and 2012 Supplement, for MUTCD 2009)</dc:source>
+      </rdf:Description>
+    </rdf:RDF>
+  </metadata>
+  <path d="M108 0L5508 0C5567.647 0 5616 48.353 5616 108L5616 2484C5616 2543.647 5567.647 2592 5508 2592L108 2592C48.353 2592 0 2543.647 0 2484L0 108C0 48.353 48.353 0 108 0Z" fill="#ffffff" stroke="#231f20" stroke-width="1"/>
+  <path d="M108 108L5508 108L5508 2484L108 2484L108 108Z" fill="#006747"/>
+  <path fill="#ffffff" d="M1623.11 1043.997L1193.259 1043.997L1193.259 467.997L1613.653 467.997L1613.653 571.161L1298.143 571.161L1298.143 678.624L1470.083 678.624L1470.083 783.507L1298.143 783.507L1298.143 940.833L1623.11 940.833Z"/>
+  <path fill="#ffffff" d="M1041.136 1043.997L952.587 1043.997L677.483 655.412L677.483 1043.997L576.898 1043.997L576.898 467.997L677.483 467.997L942.271 852.284L942.271 467.997L1041.136 467.997Z"/>
+  <path fill="#ffffff" d="M2701.803 569.442L2535.881 569.442L2535.881 1043.997L2435.295 1043.997L2435.295 569.442L2269.373 569.442L2269.373 467.997L2701.803 467.997Z"/>
+  <path fill="#ffffff" d="M2204.84 1043.997L2083.622 1043.997L1954.667 840.248L1827.431 1043.997L1706.213 1043.997L1894.488 741.382L1722.547 467.997L1845.485 467.997L1954.667 644.236L2063.849 467.997L2186.786 467.997L2017.425 741.382Z"/>
+  <path d="M4406.82 467.997L4510.523 467.997L4510.523 1043.997L4406.82 1043.997Z" fill="#ffffff"/>
+  <path fill="#ffffff" d="M3708.503 1043.997L3278.653 1043.997L3278.653 467.997L3699.047 467.997L3699.047 571.161L3383.536 571.161L3383.536 678.624L3555.477 678.624L3555.477 783.507L3383.536 783.507L3383.536 940.833L3708.503 940.833Z"/>
+  <path fill="#ffffff" d="M5040.644 569.442L4874.722 569.442L4874.722 1043.997L4774.136 1043.997L4774.136 569.442L4608.214 569.442L4608.214 467.997L5040.644 467.997Z"/>
+  <path fill="#ffffff" d="M4290.233 1043.997L4169.015 1043.997L4040.06 840.248L3912.824 1043.997L3791.606 1043.997L3979.881 741.382L3807.94 467.997L3930.878 467.997L4040.06 644.236L4149.242 467.997L4272.179 467.997L4102.818 741.382Z"/>
+</svg>
